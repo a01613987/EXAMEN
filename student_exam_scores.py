@@ -4,6 +4,7 @@ import numpy as np
 from sklearn.linear_model import LinearRegression
 
 st.title('Predicción de la calificación del examen')
+st.image('imagenexam.jpg')
 st.write('Esta aplicación predice la calificación de un alumno según sus horas de estudio, horas de sueño, asistencia y calificación del examen previo.')
 
 st.header('Datos de entrada')
