@@ -8,12 +8,13 @@ st.write('Esta aplicación predice la calificación de un alumno según sus hora
 
 st.header('Datos de entrada')
 
+
 def user_input_features():
   # Entrada
   Estudio = st.number_input('Horas de estudio:', min_value=0.0, max_value=24.0, value=0.0, step=0.5)
   Sueno = st.number_input('Horas de sueño:', min_value=0.0, max_value=24.0, value=0.0, step=0.5)
-  Asistencia = st.number_input('Porcentaje de asistencia:', min_value=0.0, max_value=100.0, value=0.0, step=1.0)
-  Previo = st.number_input('Calificación del examen previo:', min_value=0, max_value=100, value=0, step=1)
+  Asistencia = st.number_input('Porcentaje de asistencia:', min_value=50.0, max_value=100.0, value=90.0, step=1.0)
+  Previo = st.number_input('Calificación del examen previo:', min_value=40, max_value=100, value=75, step=1)
 
   user_input_data = {'hours_studied': Estudio,
                      'sleep_hours': Sueno,
